@@ -2,6 +2,7 @@
 
 **Smart India Hackathon 2026 · Problem Statement 26126 (Bharat Electronics Limited) · Team Beatles**
 
+
 A camera-only autonomous navigation system for an outdoor Unmanned Ground Vehicle: it sees, localizes and drives using a single stereo camera, with **no GPS and no LiDAR**. Demonstrated end to end in a Gazebo forest world with hills, trees and rocks.
 
 | Problem statement challenge | Our solution |
